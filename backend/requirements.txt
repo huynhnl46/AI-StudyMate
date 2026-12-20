@@ -1,0 +1,13 @@
+# Planned dependencies. After installing, run `pip freeze > requirements.lock`
+# and commit it so versions are pinned.
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy
+psycopg2-binary
+pydantic-settings
+pyjwt
+chromadb
+sentence-transformers
+pymupdf
+google-genai
